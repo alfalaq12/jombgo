@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS pegawai (
+    id SERIAL PRIMARY KEY,
+    nama VARCHAR(100),
+    jabatan VARCHAR(100)
+);

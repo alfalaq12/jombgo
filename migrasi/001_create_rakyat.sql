@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS rakyat (
+    id SERIAL PRIMARY KEY,
+    nama VARCHAR(100),
+    umur INT
+);
